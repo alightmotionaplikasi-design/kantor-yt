@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kebijakan Privasi YouTube Manager AI</title>
+  <meta name="description" content="Kebijakan privasi YouTube Manager AI, platform pribadi untuk mengelola dua channel YouTube milik pengelolanya.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">YouTube Manager AI</div>
+    <h1>Kebijakan Privasi</h1>
+    <p class="meta">Berlaku sejak [TANGGAL TERBIT] · <a href="#english">English version below</a></p>
+  </header>
+
+  <p>YouTube Manager AI adalah platform pribadi milik seorang pengelola channel YouTube untuk mengelola dua
+    channel YouTube miliknya sendiri. Platform ini berjalan di server cloud yang disewa dan dikelola pemilik
+    ([PENYEDIA CLOUD], wilayah [WILAYAH]) dan memakai YouTube API Services resmi. Platform ini bukan layanan umum:
+    hanya pemilik dan orang yang ia beri akun yang dapat masuk. Dengan menghubungkan channel ke YouTube Manager AI,
+    Anda menyetujui <a href="https://www.youtube.com/t/terms">Persyaratan Layanan YouTube</a>. Data yang diproses
+    Google tunduk pada <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+
+  <h2>Data yang diakses</h2>
+  <p>Saat sebuah channel dihubungkan lewat login Google (OAuth 2.0), platform hanya meminta izin yang dibutuhkan
+    fitur yang sedang aktif:</p>
+  <ul>
+    <li><code>youtube.readonly</code>: membaca nama, ID, dan daftar video channel, beserta metadata video.</li>
+    <li><code>youtube.upload</code>: mengunggah video dan thumbnail ke channel tersebut. Unggahan dimulai dengan
+      status <strong>private</strong>.</li>
+    <li><code>yt-analytics.readonly</code>: membaca metrik channel dan video (mis. tayangan, durasi tonton).</li>
+    <li><code>youtube.force-ssl</code>: membaca komentar pada video channel tersebut dan mengirim balasan yang
+      disetujui pengelola.</li>
+  </ul>
+  <p>Platform tidak pernah meminta atau menyimpan password Google, dan tidak membaca email, kontak, file Google
+    Drive, riwayat tontonan, atau data akun Google lain.</p>
+
+  <h2>Cara data dipakai</h2>
+  <p>Data dipakai hanya untuk mengelola channel yang dihubungkan: merencanakan dan menyiapkan konten, mengunggah
+    video, menampilkan analytics, dan membantu menanggapi komentar. Data tidak dipakai untuk iklan, tidak dijual,
+    dan tidak dipakai untuk melatih model AI.</p>
+  <p>Data setiap channel disimpan dan diproses terpisah. Data satu channel tidak dipakai untuk channel lain.</p>
+
+  <h2>Pemrosesan dengan AI</h2>
+  <p>Beberapa fitur mengirim sebagian data ke Claude API dari Anthropic untuk diproses, misalnya judul dan
+    metadata video, ringkasan analytics, atau teks komentar, guna membuat ide konten, naskah, saran judul, dan
+    draf balasan. Hanya data yang dibutuhkan fitur itu yang dikirim. Token OAuth tidak pernah dikirim. Data yang
+    dikirim tidak dipakai untuk melatih model. Hasilnya ditinjau pengelola sebelum dipublikasikan ke YouTube.</p>
+
+  <h2>Penyimpanan dan keamanan</h2>
+  <ul>
+    <li>Refresh token Google disimpan di database server dalam bentuk <strong>terenkripsi</strong> (AES-256-GCM).
+      Kunci enkripsinya disimpan terpisah dari database. Access token tidak disimpan.</li>
+    <li>Data yang disimpan: ID dan nama channel, metadata video, potret analytics, komentar yang diproses, serta
+      ide, naskah, dan aset konten yang dibuat di platform.</li>
+    <li>Dashboard hanya bisa diakses dengan akun yang dibuat pemilik. Setiap pengguna hanya dapat melihat channel
+      yang aksesnya diberikan kepadanya.</li>
+    <li>Data tidak dikirim ke pihak lain selain Google/YouTube (melalui API resmi) dan Anthropic (untuk fitur AI
+      di atas).</li>
+  </ul>
+
+  <h2>Berbagi data</h2>
+  <p>YouTube Manager AI tidak menjual, menyewakan, atau membagikan data kepada pihak ketiga selain yang
+    disebutkan di atas.</p>
+
+  <h2>Kepatuhan Google API Services</h2>
+  <p>Penggunaan dan pemindahan informasi yang diterima dari Google API oleh YouTube Manager AI mematuhi
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data
+    Policy</a>, termasuk persyaratan Limited Use.</p>
+
+  <h2>Mencabut akses dan menghapus data</h2>
+  <ul>
+    <li>Cabut akses kapan saja di halaman keamanan akun Google:
+      <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.</li>
+    <li>Saat koneksi channel diputus, refresh token terenkripsinya langsung dihapus dari database.</li>
+    <li>Untuk meminta penghapusan data lain milik sebuah channel, kirim email ke kontak di bawah. Permintaan
+      diproses dalam [JANGKA WAKTU, mis. 30 hari].</li>
+    <li>Video yang sudah diunggah ada di YouTube dan dikelola lewat YouTube Studio.</li>
+  </ul>
+
+  <h2>Perubahan</h2>
+  <p>Kebijakan ini dapat diperbarui. Tanggal berlaku di atas akan diubah setiap kali ada perubahan.</p>
+
+  <h2>Kontak</h2>
+  <p>Pertanyaan tentang kebijakan ini: <a href="mailto:memet02nrs@gmail.com">memet02nrs@gmail.com</a></p>
+
+  <hr>
+
+  <section id="english" lang="en">
+    <h2>Privacy Policy (English)</h2>
+    <p class="meta">Effective [PUBLICATION DATE]</p>
+    <p>YouTube Manager AI is a private platform operated by a YouTube channel manager to manage two YouTube
+      channels they own. It runs on a cloud server rented and operated by the owner ([CLOUD PROVIDER], region
+      [REGION]) and uses the official YouTube API Services. It is not a public service: only the owner and people
+      the owner creates accounts for can sign in. By connecting a channel to YouTube Manager AI you agree to be
+      bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Data processed by Google
+      is subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h3>Data accessed</h3>
+    <p>When a channel is connected through Google sign-in (OAuth 2.0), the platform requests only the scopes the
+      active features need: <code>youtube.readonly</code> (channel name, ID, video list and video metadata),
+      <code>youtube.upload</code> (upload videos and thumbnails, starting as <strong>private</strong>),
+      <code>yt-analytics.readonly</code> (channel and video metrics such as views and watch time) and
+      <code>youtube.force-ssl</code> (read comments on the channel's videos and post replies the manager has
+      approved). It never asks for or stores your Google password and does not access email, contacts, Drive
+      files, watch history or other Google account data.</p>
+
+    <h3>How data is used</h3>
+    <p>Data is used only to manage the connected channels: planning and preparing content, uploading videos,
+      showing analytics and helping respond to comments. It is not used for advertising, not sold, and not used
+      to train AI models. Each channel's data is stored and processed separately and is never used for the other
+      channel.</p>
+
+    <h3>AI processing</h3>
+    <p>Some features send part of the data to Anthropic's Claude API, for example video titles and metadata,
+      analytics summaries or comment text, to generate content ideas, scripts, title suggestions and reply
+      drafts. Only the data a feature needs is sent. OAuth tokens are never sent. Data sent is not used to train
+      models. Output is reviewed by the manager before anything is published to YouTube.</p>
+
+    <h3>Storage and security</h3>
+    <p>Google refresh tokens are stored in the server database <strong>encrypted</strong> (AES-256-GCM), with the
+      encryption key kept separately from the database; access tokens are not stored. Stored data: channel ID and
+      name, video metadata, analytics snapshots, processed comments, and the ideas, scripts and assets created in
+      the platform. The dashboard is reachable only with accounts created by the owner, and each user can see only
+      the channels they have been given access to. Data is not sent to anyone other than Google/YouTube (through
+      their official APIs) and Anthropic (for the AI features above).</p>
+
+    <h3>Sharing</h3>
+    <p>YouTube Manager AI does not sell, rent or share data with third parties beyond those named above.</p>
+
+    <h3>Google API Services compliance</h3>
+    <p>YouTube Manager AI's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data
+      Policy</a>, including the Limited Use requirements.</p>
+
+    <h3>Revoking access and deleting data</h3>
+    <p>Revoke access at any time on the Google security settings page,
+      <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.
+      When a channel is disconnected, its encrypted refresh token is deleted from the database immediately. To
+      request deletion of other data belonging to a channel, email the contact below; requests are handled within
+      [PERIOD, e.g. 30 days]. Uploaded videos live on YouTube and are managed in YouTube Studio.</p>
+
+    <h3>Changes and contact</h3>
+    <p>This policy may be updated; the effective date above will change when it is. Questions:
+      <a href="mailto:memet02nrs@gmail.com">memet02nrs@gmail.com</a></p>
+  </section>
+
+  <footer>YouTube Manager AI · <a href="index.html">kantor-yt</a></footer>
+</main>
+</body>
+</html>
